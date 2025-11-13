@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Nav{
+    width: 100%;
+    height: 130px;
+    background-color: lightcoral;
+    color: white;
+}
+.Nav h1{
+    text-align: center;
+    padding: 30px;
+}
+.Nav .components{
+    justify-content: center;
+    margin-top: 10px;
+    display: flex;
+    gap: 300px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.Nav .components a {
+  text-decoration: none;
+  color: white;
+}
